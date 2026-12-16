@@ -184,4 +184,5 @@ Feedstock Maintainers
 * [@JennaLipscomb](https://github.com/JennaLipscomb/)
 * [@d-cunningham](https://github.com/d-cunningham/)
 * [@mxr-conda](https://github.com/mxr-conda/)
+* [@thewchan](https://github.com/thewchan/)
 
